@@ -104,3 +104,26 @@ MIT License. See [LICENSE](LICENSE) for details.
 ---
 
 Built by [idirdev](https://github.com/idirdev)
+
+---
+
+## 🇫🇷 Français
+
+Plateforme moderne de gestion d'événements construite avec Next.js, TypeScript et Tailwind CSS. Découvrez des événements, parcourez par catégorie, consultez les détails et sélectionnez vos billets.
+
+### Fonctionnalités
+
+- **Page d'accueil** — Section héro, carrousel d'événements vedettes, grille de catégories
+- **Parcourir les événements** — Vue grille et calendrier, recherche en temps réel, filtres multiples
+- **Filtrage par catégorie** — Technologie, Musique, Business, Sport, Art, Gastronomie
+- **Vue Calendrier** — Grille mensuelle avec points d'événements et entrées cliquables
+- **Détails de l'événement** — Page complète avec bannière, informations de lieu, description et intervenants
+- **Sélection de billets** — Sélecteur interactif avec contrôles de quantité et calcul du prix
+- **12 événements simulés** — Données riches couvrant les 6 catégories
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
